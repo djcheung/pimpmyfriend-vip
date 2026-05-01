@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PimpMyFriend.vip is a playful AI gag site for turning ordinary friend photos into absurdly glamorous group shots." />
+  <meta property="og:title" content="PimpMyFriend.vip — Make your friends look suspiciously popular" />
+  <meta property="og:description" content="Upload a friend, write a prompt, and surround them with beautiful people for the ultimate harmless roast." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pimpmyfriend.vip" />
+  <title>PimpMyFriend.vip — Make your friends look suspiciously popular</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Azeret+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="PimpMyFriend home">
+      <span class="brand-mark">PMF</span>
+      <span>PimpMyFriend<span class="vip">.vip</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="#examples">Vibe</a>
+      <a href="#subscribe">Join waitlist</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> AI-powered friendship nonsense</p>
+        <h1>Make your friends look suspiciously popular.</h1>
+        <p class="lede">Upload a picture, type a ridiculous prompt, and generate a glamorous gag photo with beautiful men, women, or whatever chaotic entourage your group chat deserves.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#subscribe">Get early access</a>
+          <a class="button ghost" href="#how">See the plan</a>
+        </div>
+        <p class="microcopy">Built for roasts, birthday surprises, bachelor/bachelorette chaos, and “wait… is this real?” moments.</p>
+      </div>
+
+      <div class="hero-card reveal" aria-label="Product concept preview">
+        <div class="mock-toolbar">
+          <span></span><span></span><span></span>
+          <p>pimp-generator.preview</p>
+        </div>
+        <div class="photo-stage">
+          <div class="person original">
+            <div class="face">🙂</div>
+            <span>your friend</span>
+          </div>
+          <div class="person p1"><div class="face">✨</div><span>model energy</span></div>
+          <div class="person p2"><div class="face">💅</div><span>VIP guest</span></div>
+          <div class="person p3"><div class="face">🕺</div><span>club legend</span></div>
+          <div class="flash flash-a"></div>
+          <div class="flash flash-b"></div>
+        </div>
+        <div class="prompt-box">
+          <span class="prompt-label">Prompt</span>
+          <p>“Put Dave at an ultra-exclusive yacht party surrounded by absurdly attractive fans.”</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section-shell steps reveal">
+      <p class="eyebrow"><span class="dot"></span> Simple, stupid, hilarious</p>
+      <h2>Three steps to maximum group-chat confusion.</h2>
+      <div class="step-grid">
+        <article>
+          <span>01</span>
+          <h3>Upload a friend</h3>
+          <p>Start with a normal photo. The more ordinary, the funnier the transformation.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Write the gag</h3>
+          <p>Ask for a beach party, red carpet scene, Vegas table, wedding afterparty, or pure unhinged VIP chaos.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Send the evidence</h3>
+          <p>Download the result and drop it in the chat with zero context.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="examples" class="section-shell vibe reveal">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> The vibe</p>
+        <h2>Not a dating app. Not a serious photo editor. Just premium AI tomfoolery.</h2>
+      </div>
+      <div class="vibe-list">
+        <div><strong>Glamorous entourage</strong><span>Turn one buddy into the main character.</span></div>
+        <div><strong>Prompt-driven scenes</strong><span>From “Ibiza DJ booth” to “rom-com airport finale.”</span></div>
+        <div><strong>Designed for sharing</strong><span>Fast, funny, and obviously made for the group chat.</span></div>
+      </div>
+    </section>
+
+    <section id="subscribe" class="section-shell subscribe reveal">
+      <div class="subscribe-panel">
+        <div>
+          <p class="eyebrow"><span class="dot"></span> Coming soon</p>
+          <h2>Want to know when the chaos launches?</h2>
+          <p>Join the early list and I’ll let you know when PimpMyFriend.vip is ready for its first batch of victims.</p>
+        </div>
+        <form id="subscribe-form" class="subscribe-form">
+          <label for="email">Email address</label>
+          <div class="input-row">
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+            <button class="button primary" type="submit">Subscribe</button>
+          </div>
+          <p id="form-status" class="status" role="status">No spam. Just launch updates and maybe one ridiculous demo.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <p>© <span id="year"></span> PimpMyFriend.vip</p>
+    <p>Harmless gag-photo energy. Please roast responsibly.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
