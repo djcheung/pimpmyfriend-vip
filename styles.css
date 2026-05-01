@@ -90,6 +90,9 @@ h3 { font-size: 24px; letter-spacing: -.04em; margin-bottom: 10px; }
 input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: #fff; padding: 0 16px; font: 500 16px/1 'Inter', sans-serif; }
 input::placeholder { color: rgba(255,255,255,.4); }
 .status { min-height: 22px; margin: 12px 10px 0; font-size: 13px; }
+.status.success { color: var(--green); }
+.status.error { color: #ff7a90; }
+button:disabled { opacity: .62; cursor: wait; transform: none !important; }
 .footer { display: flex; justify-content: space-between; gap: 16px; padding: 48px 0 36px; color: var(--muted); border-top: 1px solid var(--line); }
 .reveal { opacity: 0; transform: translateY(24px); animation: reveal .75s ease forwards; }
 .hero-card.reveal { animation-delay: .12s; }
